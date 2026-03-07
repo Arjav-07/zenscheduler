@@ -4,15 +4,13 @@ import 'package:integration_test/integration_test.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:hive_ce_flutter/hive_ce_flutter.dart';
 import 'package:zenscheduler/app.dart';
-import 'package:zenscheduler/firebase_options.dart';
 import 'package:zenscheduler/injection_container.dart' as di;
 
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 
   setUpAll(() async {
-    await Firebase.initializeApp(
-        options: DefaultFirebaseOptions.currentPlatform);
+    await Firebase.initializeApp();
     await Hive.initFlutter();
     await di.init();
   });

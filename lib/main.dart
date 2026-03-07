@@ -4,7 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:hive_ce/hive.dart';
 import 'package:hive_ce_flutter/hive_flutter.dart' show HiveX;
 
-// import 'firebase_options.dart'; // removed
+import 'app.dart';
 import 'injection_container.dart' as di;
 
 void main() async {
@@ -29,24 +29,4 @@ void main() async {
   );
 
   runApp(const ZenSchedulerApp());
-}
-
-class ZenSchedulerApp extends StatelessWidget {
-  const ZenSchedulerApp({Key? key}) : super(key: key);
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Zen Scheduler',
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-        useMaterial3: true,
-      ),
-      home: const Scaffold(
-        body: Center(
-          child: Text('Zen Scheduler'),
-        ),
-      ),
-    );
-  }
 }
