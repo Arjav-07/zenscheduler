@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "979891518871",
+    "project_id": "zenscheduler-82be5",
+    "storage_bucket": "zenscheduler-82be5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:979891518871:android:c300981d7ed45936a698d2",
+        "android_client_info": {
+          "package_name": "com.example.zenscheduler"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDG-Bk0pOG-0ElO7LCOCYZ1XO5Et7xF25o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
